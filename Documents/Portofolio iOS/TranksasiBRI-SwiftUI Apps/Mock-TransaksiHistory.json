@@ -1,0 +1,79 @@
+{
+  "uuid": "de51cdc2-e7cc-4c50-9ef7-1bf9319c41dc",
+  "lastMigration": 28,
+  "name": "Hafsah SwiftUI",
+  "endpointPrefix": "",
+  "latency": 0,
+  "port": 3006,
+  "hostname": "",
+  "folders": [],
+  "routes": [
+    {
+      "uuid": "1a55b495-6fbe-41f9-ba74-c1a243587f69",
+      "type": "http",
+      "documentation": "",
+      "method": "get",
+      "endpoint": "transactions",
+      "responses": [
+        {
+          "uuid": "fd71308e-1403-42c9-8e93-05ced3dd66a7",
+          "body": "{\n  \"outletName\": \"Pangsit chili oil\",\n  \"totalAmount\": 1000000000,\n  \"totalTransactions\": 1200,\n  \"edcNumber\": \"12345678\",\n  \"transactions\": [\n    {\n      \"id\": 1,\n      \"bankName\": \"Kartu Debit\",\n      \"cardNumber\": \"601350******4351\",\n      \"amount\": 100000,\n      \"status\": \"Purchase\",\n      \"date\": \"2022-11-31\",\n      \"time\": \"23:58:59\"\n    },\n    {\n      \"id\": 2,\n      \"bankName\": \"Kartu Debit A\",\n      \"cardNumber\": \"601350******4351\",\n      \"amount\": 100000,\n      \"status\": \"Purchase\",\n      \"date\": \"2022-11-31\",\n      \"time\": \"23:59:58\"\n    },\n        {\n      \"id\": 3,\n      \"bankName\": \"Kartu Debit B\",\n      \"cardNumber\": \"601350******4351\",\n      \"amount\": 100000,\n      \"status\": \"Purchase\",\n      \"date\": \"2022-11-31\",\n      \"time\": \"23:58:59\"\n    },\n    {\n      \"id\": 4,\n      \"bankName\": \"BRIZZI\",\n      \"cardNumber\": \"601350******4351\",\n      \"amount\": 100000,\n      \"status\": \"Purchase\",\n      \"date\": \"2022-11-31\",\n      \"time\": \"23:59:58\"\n    }\n  ]\n}\n",
+          "latency": 0,
+          "statusCode": 200,
+          "label": "",
+          "headers": [],
+          "bodyType": "INLINE",
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": true,
+          "crudKey": "id"
+        }
+      ],
+      "enabled": true,
+      "responseMode": null
+    }
+  ],
+  "rootChildren": [
+    {
+      "type": "route",
+      "uuid": "1a55b495-6fbe-41f9-ba74-c1a243587f69"
+    }
+  ],
+  "proxyMode": false,
+  "proxyHost": "",
+  "proxyRemovePrefix": false,
+  "tlsOptions": {
+    "enabled": false,
+    "type": "CERT",
+    "pfxPath": "",
+    "certPath": "",
+    "keyPath": "",
+    "caPath": "",
+    "passphrase": ""
+  },
+  "cors": true,
+  "headers": [
+    {
+      "key": "Content-Type",
+      "value": "application/json"
+    }
+  ],
+  "proxyReqHeaders": [
+    {
+      "key": "",
+      "value": ""
+    }
+  ],
+  "proxyResHeaders": [
+    {
+      "key": "",
+      "value": ""
+    }
+  ],
+  "data": []
+}
